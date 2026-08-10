@@ -29,6 +29,13 @@ Structured Recipe Output
 - Prompt engineering for structured outputs
 - End-to-end multimodal AI pipeline
 
+## Key Contributions
+
+- Contributed to the development of a multimodal AI pipeline integrating object detection, image classification, and large language model generation.
+- Integrated YOLO-based ingredient detection and ResNet50-based classification outputs into the LLM recipe generation workflow.
+- Designed prompt templates and output post-processing strategies to guide the LLM in generating structured recipes.
+- Conducted system integration and debugging to resolve data format inconsistencies between computer vision and language generation modules.
+  
 ## Technologies
 
 - Python
