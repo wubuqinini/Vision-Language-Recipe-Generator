@@ -81,6 +81,6 @@ See the generated output in [`recipes_output.md`](examples/recipes_output.md).
 
 ## Future Improvements
 
-- Retrieval-Augmented Generation (RAG)
-- Better multimodal embedding models
-- Improved recipe generation evaluation
+- Incorporate Retrieval-Augmented Generation (RAG) for knowledge-enhanced recipe generation.
+- Explore multimodal embedding models for improved image-text alignment.
+- Improve generation quality evaluation using automated metrics.
