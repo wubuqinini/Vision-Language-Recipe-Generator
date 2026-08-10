@@ -53,7 +53,31 @@ Vision-Language-Recipe-Generator/
 
 ## Results
 
-The system integrates visual understanding and language generation into a complete multimodal workflow.
+### Model Evaluation
+
+The computer vision components were evaluated using classification and detection metrics.
+
+#### Confusion Matrix
+
+![Confusion Matrix](results/confusion_matrix.png)
+
+#### Precision-Recall Curve
+
+![Precision-Recall Curve](results/PR_curve.png)
+
+#### Prediction Example
+
+![Prediction Example](results/val_batch2_pred.jpg)
+
+## Example
+
+### Input Image
+
+![Example Food Image](examples/98_15345.jpg)
+
+The detected and classified ingredients are passed to the LLM-based generation module to produce a structured recipe.
+
+See the generated output in [`recipes_output.md`](examples/recipes_output.md).
 
 ## Future Improvements
 
